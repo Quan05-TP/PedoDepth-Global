@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+title: "PedoDepth-Global: A Zero-Leakage Global Benchmark, Multi-Architecture Deep/GBDT Suite, and Causal Attribution Hub for Soil A-Horizon and Solum Depth"
+message: "If you use this dataset, benchmark split, or modeling/attribution pipeline in your research, please cite this repository."
+type: software
+authors:
+  - alias: "Quan05-TP"
+    email: "quan05_tp@tju.edu.cn"
+repository-code: "https://github.com/Quan05-TP/PedoDepth-Global"
+license: MIT
+keywords:
+  - digital soil mapping
+  - soil thickness
+  - A horizon
+  - solum depth
+  - TabM
+  - Copernicus DEM GLO-90
+  - spatial cross-validation
+  - horizon censoring
+  - Shapley attribution
+  - symbolic regression
+version: "1.0.0"
+date-released: "2026-12-09"

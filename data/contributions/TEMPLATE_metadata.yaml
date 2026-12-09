@@ -1,0 +1,35 @@
+# Metadata Template for Contributed Soil Profile Datasets
+# Copy this file to: data/contributions/<YYYY>_<lab_or_author>_<region>/metadata.yaml
+
+dataset_id: "2026_examplelab_region"
+title: "Example Regional Soil A-Horizon and Solum Depth Survey"
+version: "1.0.0"
+submission_date: "2026-12-09"
+
+contributors:
+  - name: "First Last"
+    affiliation: "University / Institute"
+    orcid: "0000-0000-0000-0000"
+    email: "contributor@institution.edu"
+
+license: "CC-BY-4.0"  # Recommended: CC-BY-4.0 or CC0-1.0
+citation: "Author et al. (2026). Dataset title. Journal / Repository. DOI: 10.xxxx/xxxxx"
+
+geographic_scope:
+  continents: ["Asia"]
+  countries: ["China"]
+  bbox_wgs84: [73.5, 18.0, 135.0, 53.5]  # [min_lon, min_lat, max_lon, max_lat]
+  coordinate_system: "EPSG:4326 (WGS84)"
+
+protocol:
+  a_horizon_definition: "Bottom depth of mineral A/Ap horizon (excluding surface O/L litter), cm"
+  s_solum_definition: "Contiguous modern solum (A+E+B) bottom depth prior to first C/R/M/W horizon, cm"
+  censoring_recorded: true  # true if confirmed_CR vs right_censored is explicitly distinguished
+  max_standard_pit_depth_cm: 150
+  buried_paleosols_flagged: true
+
+intended_use:
+  # Choose one: "training_supplement" (auto-filtered >=25 km from benchmark val/test)
+  #          or "external_blind_test" (reserved strictly for out-of-distribution evaluation)
+  role: "training_supplement"
+  notes: "Describe any local laboratory conventions, Ap plow-layer notes, or special terrain regimes."

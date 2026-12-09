@@ -1,0 +1,58 @@
+{
+  "elapsed_s": 616.6,
+  "n_bench_profiles": 41630,
+  "n_unique_tiles": 3753,
+  "n_tiles_done": 3753,
+  "overall_profile_cov_pct": 100.0,
+  "cov_by_split_pct": {
+    "train": 100.0,
+    "val": 100.0,
+    "test": 100.0
+  },
+  "cov_by_continent_pct": {
+    "Africa": 100.0,
+    "Asia": 100.0,
+    "Europe": 100.0,
+    "Northern America": 100.0,
+    "Oceania": 100.0,
+    "South America": 100.0
+  },
+  "feature_cols": [
+    "glo90_elev_m",
+    "glo90_slope_deg",
+    "glo90_aspect_sin",
+    "glo90_aspect_cos",
+    "glo90_northness_slp",
+    "glo90_curv_90m",
+    "glo90_conv_90m",
+    "glo90_conc_90m",
+    "glo90_tpi_270m",
+    "glo90_tpi_810m",
+    "glo90_relief_270m",
+    "glo90_relief_810m",
+    "glo90_pct_elev_810m",
+    "glo90_tri_270m",
+    "glo90_std_810m",
+    "glo90_rel_hand_810m",
+    "glo90_near_tile_edge",
+    "glo90_valid"
+  ],
+  "feature_medians": {
+    "glo90_elev_m": 310.9832,
+    "glo90_slope_deg": 1.3006,
+    "glo90_aspect_sin": 0.0,
+    "glo90_aspect_cos": -0.0094,
+    "glo90_northness_slp": -0.0001,
+    "glo90_curv_90m": -0.0318,
+    "glo90_conv_90m": 0.0,
+    "glo90_conc_90m": 0.0318,
+    "glo90_tpi_270m": -0.0773,
+    "glo90_tpi_810m": -0.2387,
+    "glo90_relief_270m": 15.8645,
+    "glo90_relief_810m": 33.8001,
+    "glo90_pct_elev_810m": 0.5014,
+    "glo90_tri_270m": 3.5761,
+    "glo90_std_810m": 7.1835,
+    "glo90_rel_hand_810m": 14.4719
+  }
+}

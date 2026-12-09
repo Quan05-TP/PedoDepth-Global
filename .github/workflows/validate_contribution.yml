@@ -1,0 +1,59 @@
+name: Validate Collaborator Data Contributions
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'data/contributions/**'
+      - 'src/validation/validate_contribution.py'
+      - '.github/workflows/validate_contribution.yml'
+  pull_request:
+    paths:
+      - 'data/contributions/**'
+      - 'src/validation/validate_contribution.py'
+  workflow_dispatch:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install validation dependencies
+        run: |
+          pip install --no-cache-dir numpy pandas pyarrow scipy pyyaml
+
+      - name: Run PedoDepth-Global schema, censoring & 25 km spatial clearance checks
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import subprocess, sys
+
+          contrib_dir = Path("data/contributions")
+          files = list(contrib_dir.rglob("*.csv")) + list(contrib_dir.rglob("*.parquet"))
+          if not files:
+              print("No contributed data files found.")
+              sys.exit(0)
+          failed = 0
+          for f in sorted(files):
+              meta = f.parent / "metadata.yaml"
+              cmd = [sys.executable, "src/validation/validate_contribution.py", str(f)]
+              if meta.exists():
+                  cmd += ["--metadata", str(meta)]
+              elif f.name == "TEMPLATE_profiles.csv":
+                  cmd += ["--metadata", str(contrib_dir / "TEMPLATE_metadata.yaml")]
+              print(f"\n>>> Validating {f} ...")
+              rc = subprocess.call(cmd)
+              if rc != 0:
+                  failed += 1
+          if failed:
+              sys.exit(1)
+          print("\nALL CONTRIBUTED DATASETS PASSED VALIDATION!")
+          PY

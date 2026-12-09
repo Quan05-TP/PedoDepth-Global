@@ -1,0 +1,2033 @@
+{
+  "Global_A": {
+    "description": "A_cm (all 9,377 test)",
+    "fitted_params": {
+      "M1a_Heimsath97_Diff90": {
+        "c0": 19.8316,
+        "h0_1overAlpha": 1.8263,
+        "eps": 0.642
+      },
+      "M1b_Heimsath97_SinSlp90": {
+        "c0": 13.8158,
+        "h0_1overAlpha": 1.6127,
+        "eps": 0.0026
+      },
+      "M2a_Norton14_FixedEa59": {
+        "c0": 14.9842,
+        "h0": 1.1314,
+        "Ea_kJ_mol_fixed": 59.4,
+        "eps": 0.0006
+      },
+      "M2b_Norton14_FreeEa": {
+        "c0": 14.5539,
+        "h0": 1.3912,
+        "Ea_kJ_mol_fitted": 8.56,
+        "eps": 0.0009
+      },
+      "M2b_Norton14_FreeEa_pt": {
+        "c0": 19.168,
+        "h0": 0.9249,
+        "Ea_kJ_mol_fitted": 29.23,
+        "eps": 0.0003
+      },
+      "M2c_Norton14_UnconstrTPE": {
+        "c0": 21.92,
+        "cP": -2.6505,
+        "cT_invK": 1680.1,
+        "cE": 1.5699,
+        "implied_Ea_from_cP_kJ": 5.27,
+        "epsP": 20.0855,
+        "epsE": 0.0025
+      },
+      "M3_Norton14_PlusLU": {
+        "c0": 14.813,
+        "cP": 1.403,
+        "cT": 7539.7,
+        "cE": 0.818,
+        "c_sqrtLc": 8.258,
+        "c_sqrtLg": 0.774,
+        "c_sqrtLf": -2.622
+      }
+    },
+    "sr_formulas": {
+      "SR_Unseeded_TPE_Best": {
+        "terms": [
+          "E_exp_decay",
+          "log1p_E",
+          "T_x_E_log",
+          "P_x_T_exp"
+        ],
+        "formula": "0.119272*T*log(E + 1) - 0.534888*exp(0.05*T)*log(P + 1) - 12.412109*log(E + 1) + 54.799199 - 31.576881*exp(-0.125*E)"
+      },
+      "SR_Unseeded_All4_Best": {
+        "terms": [
+          "sqrt_Lc",
+          "Lg_x_T_gauss",
+          "Lc_x_T",
+          "T_cold_exp",
+          "Lc_plus_Lg"
+        ],
+        "formula": "11.232392*sqrt(Lc) - 0.512973*Lc*T + 6.416585*Lc + 6.416585*Lg - 8.081843*Lg*exp(-(0.1*T - 1.0)**2) + 18.229325 - 6.069694*exp(-0.0666666666666667*T)"
+      },
+      "SR_Seeded_All4_1SE": {
+        "terms": [
+          "sqrt_Lc"
+        ],
+        "formula": "9.734666*sqrt(Lc) + 16.543289"
+      },
+      "SR_Seeded_All4_Best": {
+        "terms": [
+          "sqrt_Lc",
+          "Lg_x_T_gauss",
+          "Lc_x_T",
+          "T_cold_exp",
+          "Lc_plus_Lg"
+        ],
+        "formula": "11.232392*sqrt(Lc) - 0.512973*Lc*T + 6.416585*Lc + 6.416585*Lg - 8.081843*Lg*exp(-(0.1*T - 1.0)**2) + 18.229325 - 6.069694*exp(-0.0666666666666667*T)"
+      }
+    },
+    "leaderboard": {
+      "M1a_Heimsath97_Diff90": {
+        "Conf": {
+          "n": 9703,
+          "ptR2": 0.0035,
+          "RMSE": 12.5,
+          "Spearman": 0.0966,
+          "raw01": 0.0058,
+          "true01": 0.0078
+        },
+        "Test": {
+          "n": 9377,
+          "ptR2": 0.01,
+          "RMSE": 12.57,
+          "Spearman": 0.1346,
+          "raw01": 0.0108,
+          "true01": 0.0155
+        }
+      },
+      "M1b_Heimsath97_SinSlp90": {
+        "Conf": {
+          "n": 9703,
+          "ptR2": 0.0076,
+          "RMSE": 12.47,
+          "Spearman": 0.1406,
+          "raw01": 0.0104,
+          "true01": 0.0141
+        },
+        "Test": {
+          "n": 9377,
+          "ptR2": 0.0248,
+          "RMSE": 12.48,
+          "Spearman": 0.1749,
+          "raw01": 0.0294,
+          "true01": 0.0422
+        }
+      },
+      "M2a_Norton14_FixedEa59": {
+        "Conf": {
+          "n": 9703,
+          "ptR2": 0.0242,
+          "RMSE": 12.37,
+          "Spearman": 0.1937,
+          "raw01": 0.0295,
+          "true01": 0.0401
+        },
+        "Test": {
+          "n": 9377,
+          "ptR2": 0.0359,
+          "RMSE": 12.41,
+          "Spearman": 0.2198,
+          "raw01": 0.0438,
+          "true01": 0.063
+        }
+      },
+      "M2b_Norton14_FreeEa": {
+        "Conf": {
+          "n": 9703,
+          "ptR2": 0.0218,
+          "RMSE": 12.38,
+          "Spearman": 0.1903,
+          "raw01": 0.0272,
+          "true01": 0.0369
+        },
+        "Test": {
+          "n": 9377,
+          "ptR2": 0.0304,
+          "RMSE": 12.44,
+          "Spearman": 0.2128,
+          "raw01": 0.0367,
+          "true01": 0.0527
+        }
+      },
+      "M2b_Norton14_FreeEa_pt": {
+        "Conf": {
+          "n": 9703,
+          "ptR2": 0.0161,
+          "RMSE": 12.42,
+          "Spearman": 0.1699,
+          "raw01": 0.0195,
+          "true01": 0.0264
+        },
+        "Test": {
+          "n": 9377,
+          "ptR2": 0.0216,
+          "RMSE": 12.5,
+          "Spearman": 0.1827,
+          "raw01": 0.0289,
+          "true01": 0.0416
+        }
+      },
+      "M2c_Norton14_UnconstrTPE": {
+        "Conf": {
+          "n": 9703,
+          "ptR2": 0.0082,
+          "RMSE": 12.47,
+          "Spearman": 0.1426,
+          "raw01": 0.011,
+          "true01": 0.0149
+        },
+        "Test": {
+          "n": 9377,
+          "ptR2": 0.0272,
+          "RMSE": 12.46,
+          "Spearman": 0.1793,
+          "raw01": 0.0325,
+          "true01": 0.0467
+        }
+      },
+      "SR_Unseeded_TPE_Best": {
+        "Conf": {
+          "n": 9703,
+          "ptR2": 0.0095,
+          "RMSE": 12.46,
+          "Spearman": 0.1417,
+          "raw01": 0.012,
+          "true01": 0.0163
+        },
+        "Test": {
+          "n": 9377,
+          "ptR2": 0.0177,
+          "RMSE": 12.52,
+          "Spearman": 0.1418,
+          "raw01": 0.0235,
+          "true01": 0.0338
+        }
+      },
+      "GAM_TPE_Only": {
+        "Conf": {
+          "n": 9703,
+          "ptR2": 0.0075,
+          "RMSE": 12.47,
+          "Spearman": 0.1542,
+          "raw01": 0.0099,
+          "true01": 0.0135
+        },
+        "Test": {
+          "n": 9377,
+          "ptR2": 0.0224,
+          "RMSE": 12.49,
+          "Spearman": 0.1797,
+          "raw01": 0.028,
+          "true01": 0.0403
+        }
+      },
+      "M3_Norton14_PlusLU": {
+        "Conf": {
+          "n": 9703,
+          "ptR2": 0.0573,
+          "RMSE": 12.16,
+          "Spearman": 0.2944,
+          "raw01": 0.0681,
+          "true01": 0.0926
+        },
+        "Test": {
+          "n": 9377,
+          "ptR2": 0.0753,
+          "RMSE": 12.15,
+          "Spearman": 0.3263,
+          "raw01": 0.0963,
+          "true01": 0.1385
+        }
+      },
+      "SR_Unseeded_All4_Best": {
+        "Conf": {
+          "n": 9703,
+          "ptR2": 0.0631,
+          "RMSE": 12.12,
+          "Spearman": 0.3192,
+          "raw01": 0.0749,
+          "true01": 0.1018
+        },
+        "Test": {
+          "n": 9377,
+          "ptR2": 0.0894,
+          "RMSE": 12.06,
+          "Spearman": 0.3379,
+          "raw01": 0.1177,
+          "true01": 0.1691
+        }
+      },
+      "SR_Seeded_All4_1SE": {
+        "Conf": {
+          "n": 9703,
+          "ptR2": 0.0406,
+          "RMSE": 12.26,
+          "Spearman": 0.2772,
+          "raw01": 0.0482,
+          "true01": 0.0656
+        },
+        "Test": {
+          "n": 9377,
+          "ptR2": 0.0462,
+          "RMSE": 12.34,
+          "Spearman": 0.2894,
+          "raw01": 0.0608,
+          "true01": 0.0874
+        }
+      },
+      "SR_Seeded_All4_Best": {
+        "Conf": {
+          "n": 9703,
+          "ptR2": 0.0631,
+          "RMSE": 12.12,
+          "Spearman": 0.3192,
+          "raw01": 0.0749,
+          "true01": 0.1018
+        },
+        "Test": {
+          "n": 9377,
+          "ptR2": 0.0894,
+          "RMSE": 12.06,
+          "Spearman": 0.3379,
+          "raw01": 0.1177,
+          "true01": 0.1691
+        }
+      },
+      "GAM_All4": {
+        "Conf": {
+          "n": 9703,
+          "ptR2": 0.0572,
+          "RMSE": 12.16,
+          "Spearman": 0.2864,
+          "raw01": 0.0679,
+          "true01": 0.0923
+        },
+        "Test": {
+          "n": 9377,
+          "ptR2": 0.0682,
+          "RMSE": 12.2,
+          "Spearman": 0.3095,
+          "raw01": 0.0897,
+          "true01": 0.1288
+        }
+      }
+    },
+    "paired_bootstrap_2500x": {
+      "SR_UnseededTPE_vs_NortonFreeEa": {
+        "pt": {
+          "delta": -0.0126,
+          "ci95": [
+            -0.0242,
+            -0.0006
+          ],
+          "P_gt_0": 0.0204
+        },
+        "raw01": {
+          "delta": -0.0132,
+          "ci95": [
+            -0.0278,
+            0.0013
+          ],
+          "P_gt_0": 0.0416
+        },
+        "true01": {
+          "delta": -0.0191,
+          "ci95": [
+            -0.0415,
+            0.0018
+          ],
+          "P_gt_0": 0.0416
+        }
+      },
+      "SR_UnseededTPE_vs_NortonUnconstr": {
+        "pt": {
+          "delta": -0.0091,
+          "ci95": [
+            -0.0206,
+            0.0025
+          ],
+          "P_gt_0": 0.0684
+        },
+        "raw01": {
+          "delta": -0.0087,
+          "ci95": [
+            -0.0221,
+            0.0052
+          ],
+          "P_gt_0": 0.1132
+        },
+        "true01": {
+          "delta": -0.0125,
+          "ci95": [
+            -0.0315,
+            0.0073
+          ],
+          "P_gt_0": 0.1132
+        }
+      },
+      "NortonUnconstr_vs_NortonFreeEa": {
+        "pt": {
+          "delta": -0.0034,
+          "ci95": [
+            -0.0124,
+            0.0045
+          ],
+          "P_gt_0": 0.226
+        },
+        "raw01": {
+          "delta": -0.0045,
+          "ci95": [
+            -0.0163,
+            0.006
+          ],
+          "P_gt_0": 0.2312
+        },
+        "true01": {
+          "delta": -0.0066,
+          "ci95": [
+            -0.0243,
+            0.0085
+          ],
+          "P_gt_0": 0.2312
+        }
+      },
+      "NortonFreeEa_vs_Heimsath97": {
+        "pt": {
+          "delta": 0.0057,
+          "ci95": [
+            -0.002,
+            0.0147
+          ],
+          "P_gt_0": 0.9232
+        },
+        "raw01": {
+          "delta": 0.0075,
+          "ci95": [
+            -0.0027,
+            0.0193
+          ],
+          "P_gt_0": 0.922
+        },
+        "true01": {
+          "delta": 0.0109,
+          "ci95": [
+            -0.004,
+            0.0285
+          ],
+          "P_gt_0": 0.922
+        }
+      },
+      "SR_SeededAll4_vs_NortonFreeEa": {
+        "pt": {
+          "delta": 0.0588,
+          "ci95": [
+            0.0342,
+            0.0822
+          ],
+          "P_gt_0": 1.0
+        },
+        "raw01": {
+          "delta": 0.0805,
+          "ci95": [
+            0.0511,
+            0.1071
+          ],
+          "P_gt_0": 1.0
+        },
+        "true01": {
+          "delta": 0.1157,
+          "ci95": [
+            0.0742,
+            0.1547
+          ],
+          "P_gt_0": 1.0
+        }
+      },
+      "SR_SeededAll4_vs_NortonPlusLU": {
+        "pt": {
+          "delta": 0.0142,
+          "ci95": [
+            -0.0023,
+            0.0308
+          ],
+          "P_gt_0": 0.9532
+        },
+        "raw01": {
+          "delta": 0.0211,
+          "ci95": [
+            0.0016,
+            0.0403
+          ],
+          "P_gt_0": 0.9824
+        },
+        "true01": {
+          "delta": 0.0301,
+          "ci95": [
+            0.0025,
+            0.0565
+          ],
+          "P_gt_0": 0.9824
+        }
+      },
+      "SR_UnseededAll4_vs_NortonPlusLU": {
+        "pt": {
+          "delta": 0.0142,
+          "ci95": [
+            -0.0023,
+            0.0308
+          ],
+          "P_gt_0": 0.9532
+        },
+        "raw01": {
+          "delta": 0.0211,
+          "ci95": [
+            0.0016,
+            0.0403
+          ],
+          "P_gt_0": 0.9824
+        },
+        "true01": {
+          "delta": 0.0301,
+          "ci95": [
+            0.0025,
+            0.0565
+          ],
+          "P_gt_0": 0.9824
+        }
+      },
+      "GAM_All4_vs_SR_SeededAll4": {
+        "pt": {
+          "delta": -0.0209,
+          "ci95": [
+            -0.039,
+            -0.0057
+          ],
+          "P_gt_0": 0.0028
+        },
+        "raw01": {
+          "delta": -0.0276,
+          "ci95": [
+            -0.0501,
+            -0.0078
+          ],
+          "P_gt_0": 0.0024
+        },
+        "true01": {
+          "delta": -0.0394,
+          "ci95": [
+            -0.0699,
+            -0.0116
+          ],
+          "P_gt_0": 0.0024
+        }
+      }
+    },
+    "sr_structural_stability_50x": {
+      "mean_jaccard": 0.346,
+      "exact_set_match_of_50": 0,
+      "top_terms_unseeded": [
+        [
+          "sqrt_Lc",
+          1.0
+        ],
+        [
+          "Lc_x_T",
+          0.78
+        ],
+        [
+          "T_gauss10",
+          0.36
+        ],
+        [
+          "Lf",
+          0.34
+        ],
+        [
+          "Lc_plus_Lg",
+          0.2
+        ],
+        [
+          "Lg_x_T_gauss",
+          0.16
+        ],
+        [
+          "P_sat_05",
+          0.14
+        ],
+        [
+          "T_warm_exp",
+          0.12
+        ]
+      ],
+      "top_terms_seeded": [
+        [
+          "sqrt_Lc",
+          1.0
+        ],
+        [
+          "Lc_x_T",
+          0.76
+        ],
+        [
+          "T_gauss10",
+          0.36
+        ],
+        [
+          "Lf",
+          0.36
+        ],
+        [
+          "Lc_plus_Lg",
+          0.2
+        ],
+        [
+          "Lg_x_T_gauss",
+          0.16
+        ],
+        [
+          "P_sat_05",
+          0.14
+        ],
+        [
+          "T_warm_exp",
+          0.12
+        ]
+      ]
+    },
+    "loco_comparison": {
+      "Northern America": {
+        "n": 23903,
+        "Norton14_ptR2": -0.1435,
+        "Norton14_rho": 0.136,
+        "NortonLU_ptR2": -0.209,
+        "NortonLU_rho": 0.27,
+        "SR_Best_ptR2": -0.2095,
+        "SR_Best_rho": 0.276
+      },
+      "Africa": {
+        "n": 7678,
+        "Norton14_ptR2": -0.0631,
+        "Norton14_rho": -0.047,
+        "NortonLU_ptR2": -0.0365,
+        "NortonLU_rho": 0.046,
+        "SR_Best_ptR2": -0.0265,
+        "SR_Best_rho": 0.034
+      },
+      "Asia": {
+        "n": 1914,
+        "Norton14_ptR2": -0.053,
+        "Norton14_rho": -0.04,
+        "NortonLU_ptR2": -0.016,
+        "NortonLU_rho": 0.085,
+        "SR_Best_ptR2": 0.0138,
+        "SR_Best_rho": 0.15
+      },
+      "Europe": {
+        "n": 979,
+        "Norton14_ptR2": -0.3315,
+        "Norton14_rho": 0.173,
+        "NortonLU_ptR2": -0.1883,
+        "NortonLU_rho": 0.404,
+        "SR_Best_ptR2": -0.1153,
+        "SR_Best_rho": 0.422
+      },
+      "South America": {
+        "n": 1542,
+        "Norton14_ptR2": -0.0446,
+        "Norton14_rho": 0.029,
+        "NortonLU_ptR2": -0.0586,
+        "NortonLU_rho": 0.098,
+        "SR_Best_ptR2": -0.0464,
+        "SR_Best_rho": 0.145
+      }
+    },
+    "extreme_boundary_cm": {
+      "Cold_Arid_Steep": {
+        "Norton14_FreeEa": 12.7,
+        "Norton14_PlusLU": 11.2,
+        "SR_Unseeded_TPE": 9.0,
+        "SR_Seeded_All4": 7.7
+      },
+      "Temp_Humid_Flat": {
+        "Norton14_FreeEa": 21.0,
+        "Norton14_PlusLU": 23.8,
+        "SR_Unseeded_TPE": 20.0,
+        "SR_Seeded_All4": 23.2
+      },
+      "Trop_Wet_Flat": {
+        "Norton14_FreeEa": 23.1,
+        "Norton14_PlusLU": 19.6,
+        "SR_Unseeded_TPE": 18.2,
+        "SR_Seeded_All4": 17.9
+      },
+      "Hot_Extreme_Flat": {
+        "Norton14_FreeEa": 21.1,
+        "Norton14_PlusLU": 19.7,
+        "SR_Unseeded_TPE": 18.4,
+        "SR_Seeded_All4": 19.6
+      },
+      "Trop_Wet_Steep": {
+        "Norton14_FreeEa": 17.5,
+        "Norton14_PlusLU": 16.3,
+        "SR_Unseeded_TPE": 19.1,
+        "SR_Seeded_All4": 17.7
+      },
+      "Hot_Desert_Flat": {
+        "Norton14_FreeEa": 16.3,
+        "Norton14_PlusLU": 15.8,
+        "SR_Unseeded_TPE": 20.8,
+        "SR_Seeded_All4": 17.5
+      }
+    }
+  },
+  "Global_S_Frozen": {
+    "description": "S_solum_cm frozen (all 9,377 test, 51.5% right-censored)",
+    "fitted_params": {
+      "M1a_Heimsath97_Diff90": {
+        "c0": 326.6129,
+        "h0_1overAlpha": 52.6181,
+        "eps": 54.5982
+      },
+      "M1b_Heimsath97_SinSlp90": {
+        "c0": 1726.295,
+        "h0_1overAlpha": 701.5325,
+        "eps": 9.8891
+      },
+      "M2a_Norton14_FixedEa59": {
+        "c0": 84.3004,
+        "h0": 17.4465,
+        "Ea_kJ_mol_fixed": 59.4,
+        "eps": 0.1989
+      },
+      "M2b_Norton14_FreeEa": {
+        "c0": 74.5699,
+        "h0": 32.5398,
+        "Ea_kJ_mol_fitted": 1.32,
+        "eps": 0.2064
+      },
+      "M2b_Norton14_FreeEa_pt": {
+        "c0": 179.6788,
+        "h0": 31.9157,
+        "Ea_kJ_mol_fitted": 0.39,
+        "eps": 5.2538
+      },
+      "M2c_Norton14_UnconstrTPE": {
+        "c0": 6719.3026,
+        "cP": 34.1731,
+        "cT_invK": 3288.5,
+        "cE": 2198.2938,
+        "implied_Ea_from_cP_kJ": 0.8,
+        "epsP": 0.0265,
+        "epsE": 20.0855
+      },
+      "M3_Norton14_PlusLU": {
+        "c0": 59.623,
+        "cP": 9.723,
+        "cT": 70185.9,
+        "cE": 131.215,
+        "c_sqrtLc": 21.857,
+        "c_sqrtLg": 37.64,
+        "c_sqrtLf": 62.196
+      }
+    },
+    "sr_formulas": {
+      "SR_Unseeded_TPE_Best": {
+        "terms": [
+          "P_sat_12",
+          "T_x_E_log",
+          "P_over_T30",
+          "E"
+        ],
+        "formula": "-1.4907*E - 1693.898039*P/(T + 30.0) + 282.259893*P/(P + 1.2) - 0.450616*T*log(E + 1) + 38.580034"
+      },
+      "SR_Unseeded_All4_Best": {
+        "terms": [
+          "T_warm_exp",
+          "T_x_E_log",
+          "sqrt_Lf",
+          "Lc_plus_Lg",
+          "T"
+        ],
+        "formula": "43.345992*Lc + 76.908385*sqrt(Lf) + 43.345992*Lg - 0.984447*T*log(E + 1) + 8.955336*T - 34.209681*exp(0.0666666666666667*T) + 30.605738"
+      },
+      "SR_Seeded_All4_1SE": {
+        "terms": [
+          "P_sat_05",
+          "E_exp_decay",
+          "sqrt_Lf",
+          "sqrt_Lg"
+        ],
+        "formula": "39.967555*sqrt(Lf) + 28.852839*sqrt(Lg) + 79.681113*P/(P + 0.5) - 22.284794 + 62.72173*exp(-0.125*E)"
+      },
+      "SR_Seeded_All4_Best": {
+        "terms": [
+          "T_warm_exp",
+          "Heimsath_ratio",
+          "sqrt_Lf",
+          "sqrt_Lg",
+          "T"
+        ],
+        "formula": "40.97045*sqrt(Lf) + 34.694964*sqrt(Lg) + 6.318013*T - 27.881443*exp(0.0666666666666667*T) + 15.663323*log((P + 0.1)/(0.1*E + 0.1)) + 40.981882"
+      }
+    },
+    "leaderboard": {
+      "M1a_Heimsath97_Diff90": {
+        "Conf": {
+          "n": 9703,
+          "ptR2": -0.0387,
+          "RMSE": 62.01,
+          "Spearman": 0.04,
+          "raw01": -0.0466,
+          "true01": -0.0641
+        },
+        "Test": {
+          "n": 9377,
+          "ptR2": -0.0178,
+          "RMSE": 59.39,
+          "Spearman": 0.0592,
+          "raw01": -0.0238,
+          "true01": -0.0331
+        }
+      },
+      "M1b_Heimsath97_SinSlp90": {
+        "Conf": {
+          "n": 9703,
+          "ptR2": -0.0275,
+          "RMSE": 61.68,
+          "Spearman": 0.0854,
+          "raw01": -0.033,
+          "true01": -0.0455
+        },
+        "Test": {
+          "n": 9377,
+          "ptR2": -0.0069,
+          "RMSE": 59.07,
+          "Spearman": 0.0945,
+          "raw01": -0.0087,
+          "true01": -0.0121
+        }
+      },
+      "M2a_Norton14_FixedEa59": {
+        "Conf": {
+          "n": 9703,
+          "ptR2": -0.0245,
+          "RMSE": 61.59,
+          "Spearman": 0.1589,
+          "raw01": -0.0298,
+          "true01": -0.0411
+        },
+        "Test": {
+          "n": 9377,
+          "ptR2": 0.0046,
+          "RMSE": 58.73,
+          "Spearman": 0.2046,
+          "raw01": 0.006,
+          "true01": 0.0084
+        }
+      },
+      "M2b_Norton14_FreeEa": {
+        "Conf": {
+          "n": 9703,
+          "ptR2": -0.0013,
+          "RMSE": 60.89,
+          "Spearman": 0.2046,
+          "raw01": -0.0019,
+          "true01": -0.0026
+        },
+        "Test": {
+          "n": 9377,
+          "ptR2": 0.0208,
+          "RMSE": 58.25,
+          "Spearman": 0.2274,
+          "raw01": 0.0281,
+          "true01": 0.0391
+        }
+      },
+      "M2b_Norton14_FreeEa_pt": {
+        "Conf": {
+          "n": 9703,
+          "ptR2": 0.0046,
+          "RMSE": 60.71,
+          "Spearman": 0.212,
+          "raw01": 0.0063,
+          "true01": 0.0086
+        },
+        "Test": {
+          "n": 9377,
+          "ptR2": 0.0263,
+          "RMSE": 58.09,
+          "Spearman": 0.2376,
+          "raw01": 0.0362,
+          "true01": 0.0503
+        }
+      },
+      "M2c_Norton14_UnconstrTPE": {
+        "Conf": {
+          "n": 9703,
+          "ptR2": -0.0012,
+          "RMSE": 60.88,
+          "Spearman": 0.2067,
+          "raw01": -0.0011,
+          "true01": -0.0015
+        },
+        "Test": {
+          "n": 9377,
+          "ptR2": 0.0216,
+          "RMSE": 58.23,
+          "Spearman": 0.2289,
+          "raw01": 0.0294,
+          "true01": 0.0409
+        }
+      },
+      "SR_Unseeded_TPE_Best": {
+        "Conf": {
+          "n": 9703,
+          "ptR2": 0.0069,
+          "RMSE": 60.64,
+          "Spearman": 0.2102,
+          "raw01": 0.0088,
+          "true01": 0.0122
+        },
+        "Test": {
+          "n": 9377,
+          "ptR2": 0.0272,
+          "RMSE": 58.06,
+          "Spearman": 0.2491,
+          "raw01": 0.0377,
+          "true01": 0.0524
+        }
+      },
+      "GAM_TPE_Only": {
+        "Conf": {
+          "n": 9703,
+          "ptR2": 0.0432,
+          "RMSE": 59.52,
+          "Spearman": 0.2493,
+          "raw01": 0.052,
+          "true01": 0.0715
+        },
+        "Test": {
+          "n": 9377,
+          "ptR2": 0.0713,
+          "RMSE": 56.73,
+          "Spearman": 0.2944,
+          "raw01": 0.0933,
+          "true01": 0.1297
+        }
+      },
+      "M3_Norton14_PlusLU": {
+        "Conf": {
+          "n": 9703,
+          "ptR2": 0.0169,
+          "RMSE": 60.33,
+          "Spearman": 0.2242,
+          "raw01": 0.0206,
+          "true01": 0.0283
+        },
+        "Test": {
+          "n": 9377,
+          "ptR2": 0.0382,
+          "RMSE": 57.74,
+          "Spearman": 0.275,
+          "raw01": 0.0512,
+          "true01": 0.0712
+        }
+      },
+      "SR_Unseeded_All4_Best": {
+        "Conf": {
+          "n": 9703,
+          "ptR2": 0.0571,
+          "RMSE": 59.08,
+          "Spearman": 0.2692,
+          "raw01": 0.069,
+          "true01": 0.095
+        },
+        "Test": {
+          "n": 9377,
+          "ptR2": 0.0898,
+          "RMSE": 56.16,
+          "Spearman": 0.317,
+          "raw01": 0.1211,
+          "true01": 0.1684
+        }
+      },
+      "SR_Seeded_All4_1SE": {
+        "Conf": {
+          "n": 9703,
+          "ptR2": 0.0108,
+          "RMSE": 60.52,
+          "Spearman": 0.2055,
+          "raw01": 0.0145,
+          "true01": 0.0199
+        },
+        "Test": {
+          "n": 9377,
+          "ptR2": 0.0395,
+          "RMSE": 57.7,
+          "Spearman": 0.2512,
+          "raw01": 0.0551,
+          "true01": 0.0766
+        }
+      },
+      "SR_Seeded_All4_Best": {
+        "Conf": {
+          "n": 9703,
+          "ptR2": 0.0358,
+          "RMSE": 59.75,
+          "Spearman": 0.239,
+          "raw01": 0.0434,
+          "true01": 0.0597
+        },
+        "Test": {
+          "n": 9377,
+          "ptR2": 0.091,
+          "RMSE": 56.13,
+          "Spearman": 0.3053,
+          "raw01": 0.1212,
+          "true01": 0.1686
+        }
+      },
+      "GAM_All4": {
+        "Conf": {
+          "n": 9703,
+          "ptR2": 0.0629,
+          "RMSE": 58.9,
+          "Spearman": 0.2658,
+          "raw01": 0.0763,
+          "true01": 0.105
+        },
+        "Test": {
+          "n": 9377,
+          "ptR2": 0.0971,
+          "RMSE": 55.94,
+          "Spearman": 0.3153,
+          "raw01": 0.1276,
+          "true01": 0.1775
+        }
+      }
+    },
+    "paired_bootstrap_2500x": {
+      "SR_UnseededTPE_vs_NortonFreeEa": {
+        "pt": {
+          "delta": 0.0061,
+          "ci95": [
+            -0.0178,
+            0.0253
+          ],
+          "P_gt_0": 0.7308
+        },
+        "raw01": {
+          "delta": 0.0091,
+          "ci95": [
+            -0.0204,
+            0.0324
+          ],
+          "P_gt_0": 0.7696
+        },
+        "true01": {
+          "delta": 0.013,
+          "ci95": [
+            -0.0263,
+            0.0452
+          ],
+          "P_gt_0": 0.7696
+        }
+      },
+      "SR_UnseededTPE_vs_NortonUnconstr": {
+        "pt": {
+          "delta": 0.0054,
+          "ci95": [
+            -0.0187,
+            0.0252
+          ],
+          "P_gt_0": 0.7056
+        },
+        "raw01": {
+          "delta": 0.0078,
+          "ci95": [
+            -0.0216,
+            0.0316
+          ],
+          "P_gt_0": 0.7372
+        },
+        "true01": {
+          "delta": 0.0113,
+          "ci95": [
+            -0.0291,
+            0.0448
+          ],
+          "P_gt_0": 0.7372
+        }
+      },
+      "NortonUnconstr_vs_NortonFreeEa": {
+        "pt": {
+          "delta": 0.0007,
+          "ci95": [
+            -0.0016,
+            0.0029
+          ],
+          "P_gt_0": 0.732
+        },
+        "raw01": {
+          "delta": 0.0012,
+          "ci95": [
+            -0.0017,
+            0.004
+          ],
+          "P_gt_0": 0.8028
+        },
+        "true01": {
+          "delta": 0.0017,
+          "ci95": [
+            -0.0023,
+            0.0058
+          ],
+          "P_gt_0": 0.8028
+        }
+      },
+      "NortonFreeEa_vs_Heimsath97": {
+        "pt": {
+          "delta": 0.0269,
+          "ci95": [
+            -0.0212,
+            0.0699
+          ],
+          "P_gt_0": 0.8808
+        },
+        "raw01": {
+          "delta": 0.0358,
+          "ci95": [
+            -0.0264,
+            0.0918
+          ],
+          "P_gt_0": 0.8844
+        },
+        "true01": {
+          "delta": 0.0504,
+          "ci95": [
+            -0.0358,
+            0.1305
+          ],
+          "P_gt_0": 0.8844
+        }
+      },
+      "SR_SeededAll4_vs_NortonFreeEa": {
+        "pt": {
+          "delta": 0.0709,
+          "ci95": [
+            0.0401,
+            0.1103
+          ],
+          "P_gt_0": 1.0
+        },
+        "raw01": {
+          "delta": 0.0938,
+          "ci95": [
+            0.0525,
+            0.1454
+          ],
+          "P_gt_0": 1.0
+        },
+        "true01": {
+          "delta": 0.1303,
+          "ci95": [
+            0.0749,
+            0.193
+          ],
+          "P_gt_0": 1.0
+        }
+      },
+      "SR_SeededAll4_vs_NortonPlusLU": {
+        "pt": {
+          "delta": 0.0543,
+          "ci95": [
+            0.0238,
+            0.0983
+          ],
+          "P_gt_0": 1.0
+        },
+        "raw01": {
+          "delta": 0.0717,
+          "ci95": [
+            0.0329,
+            0.1296
+          ],
+          "P_gt_0": 1.0
+        },
+        "true01": {
+          "delta": 0.0991,
+          "ci95": [
+            0.0477,
+            0.1723
+          ],
+          "P_gt_0": 1.0
+        }
+      },
+      "SR_UnseededAll4_vs_NortonPlusLU": {
+        "pt": {
+          "delta": 0.0528,
+          "ci95": [
+            0.0244,
+            0.0904
+          ],
+          "P_gt_0": 1.0
+        },
+        "raw01": {
+          "delta": 0.0712,
+          "ci95": [
+            0.033,
+            0.1229
+          ],
+          "P_gt_0": 1.0
+        },
+        "true01": {
+          "delta": 0.0987,
+          "ci95": [
+            0.0481,
+            0.1619
+          ],
+          "P_gt_0": 1.0
+        }
+      },
+      "GAM_All4_vs_SR_SeededAll4": {
+        "pt": {
+          "delta": 0.0058,
+          "ci95": [
+            -0.0087,
+            0.0201
+          ],
+          "P_gt_0": 0.7908
+        },
+        "raw01": {
+          "delta": 0.0062,
+          "ci95": [
+            -0.0119,
+            0.0245
+          ],
+          "P_gt_0": 0.7636
+        },
+        "true01": {
+          "delta": 0.0088,
+          "ci95": [
+            -0.0159,
+            0.0346
+          ],
+          "P_gt_0": 0.7636
+        }
+      }
+    },
+    "sr_structural_stability_50x": {
+      "mean_jaccard": 0.172,
+      "exact_set_match_of_50": 0,
+      "top_terms_unseeded": [
+        [
+          "P_sat_05",
+          0.96
+        ],
+        [
+          "sqrt_Lf",
+          0.54
+        ],
+        [
+          "P_opt_humid",
+          0.48
+        ],
+        [
+          "T_cold_exp",
+          0.36
+        ],
+        [
+          "E_exp_decay",
+          0.34
+        ],
+        [
+          "E",
+          0.32
+        ],
+        [
+          "sqrt_Lg",
+          0.3
+        ],
+        [
+          "P_x_E_log",
+          0.18
+        ]
+      ],
+      "top_terms_seeded": [
+        [
+          "P_sat_05",
+          0.68
+        ],
+        [
+          "P_opt_humid",
+          0.54
+        ],
+        [
+          "sqrt_Lf",
+          0.54
+        ],
+        [
+          "sqrt_Lg",
+          0.38
+        ],
+        [
+          "T_cold_exp",
+          0.34
+        ],
+        [
+          "E",
+          0.32
+        ],
+        [
+          "Heimsath_ratio",
+          0.24
+        ],
+        [
+          "Lf_x_P_log",
+          0.18
+        ]
+      ]
+    },
+    "loco_comparison": {
+      "Northern America": {
+        "n": 23903,
+        "Norton14_ptR2": -0.1872,
+        "Norton14_rho": 0.298,
+        "NortonLU_ptR2": -0.1471,
+        "NortonLU_rho": 0.341,
+        "SR_Best_ptR2": -0.1852,
+        "SR_Best_rho": 0.269
+      },
+      "Africa": {
+        "n": 7678,
+        "Norton14_ptR2": -0.0592,
+        "Norton14_rho": 0.104,
+        "NortonLU_ptR2": -0.0677,
+        "NortonLU_rho": 0.124,
+        "SR_Best_ptR2": -0.0917,
+        "SR_Best_rho": 0.088
+      },
+      "Asia": {
+        "n": 1914,
+        "Norton14_ptR2": -0.3337,
+        "Norton14_rho": 0.204,
+        "NortonLU_ptR2": -0.2885,
+        "NortonLU_rho": 0.203,
+        "SR_Best_ptR2": -0.3258,
+        "SR_Best_rho": 0.05
+      },
+      "Europe": {
+        "n": 979,
+        "Norton14_ptR2": -0.2025,
+        "Norton14_rho": -0.001,
+        "NortonLU_ptR2": -0.3722,
+        "NortonLU_rho": 0.05,
+        "SR_Best_ptR2": -0.2949,
+        "SR_Best_rho": -0.061
+      },
+      "South America": {
+        "n": 1542,
+        "Norton14_ptR2": -0.6023,
+        "Norton14_rho": 0.336,
+        "NortonLU_ptR2": -0.4696,
+        "NortonLU_rho": 0.315,
+        "SR_Best_ptR2": -0.4258,
+        "SR_Best_rho": 0.305
+      }
+    },
+    "extreme_boundary_cm": {
+      "Cold_Arid_Steep": {
+        "Norton14_FreeEa": 26.5,
+        "Norton14_PlusLU": -5.6,
+        "SR_Unseeded_TPE": 34.7,
+        "SR_Seeded_All4": -57.7
+      },
+      "Temp_Humid_Flat": {
+        "Norton14_FreeEa": 124.7,
+        "Norton14_PlusLU": 126.0,
+        "SR_Unseeded_TPE": 123.6,
+        "SR_Seeded_All4": 123.3
+      },
+      "Trop_Wet_Flat": {
+        "Norton14_FreeEa": 166.4,
+        "Norton14_PlusLU": 158.3,
+        "SR_Unseeded_TPE": 140.7,
+        "SR_Seeded_All4": 137.2
+      },
+      "Hot_Extreme_Flat": {
+        "Norton14_FreeEa": 137.9,
+        "Norton14_PlusLU": 138.0,
+        "SR_Unseeded_TPE": 143.9,
+        "SR_Seeded_All4": 48.6
+      },
+      "Trop_Wet_Steep": {
+        "Norton14_FreeEa": 127.6,
+        "Norton14_PlusLU": 104.0,
+        "SR_Unseeded_TPE": 58.0,
+        "SR_Seeded_All4": 99.6
+      },
+      "Hot_Desert_Flat": {
+        "Norton14_FreeEa": 27.1,
+        "Norton14_PlusLU": 48.4,
+        "SR_Unseeded_TPE": 37.0,
+        "SR_Seeded_All4": 3.3
+      }
+    }
+  },
+  "HN_Domain_S_ModernCR": {
+    "description": "Strict Heimsath-Norton erosional hillslope + confirmed C/R",
+    "fitted_params": {
+      "M1a_Heimsath97_Diff90": {
+        "c0": 64.9983,
+        "h0_1overAlpha": 1.2464,
+        "eps": 0.0003
+      },
+      "M1b_Heimsath97_SinSlp90": {
+        "c0": 53.0395,
+        "h0_1overAlpha": 5.7795,
+        "eps": 0.0003
+      },
+      "M2a_Norton14_FixedEa59": {
+        "c0": 51.7606,
+        "h0": 5.2328,
+        "Ea_kJ_mol_fixed": 59.4,
+        "eps": 0.0003
+      },
+      "M2b_Norton14_FreeEa": {
+        "c0": 46.1856,
+        "h0": 14.1865,
+        "Ea_kJ_mol_fitted": 0.0,
+        "eps": 0.1117
+      },
+      "M2b_Norton14_FreeEa_pt": {
+        "c0": 96.4758,
+        "h0": 13.6996,
+        "Ea_kJ_mol_fitted": 0.0,
+        "eps": 4.9483
+      },
+      "M2c_Norton14_UnconstrTPE": {
+        "c0": 50.6588,
+        "cP": 16.8085,
+        "cT_invK": -57742.6,
+        "cE": 9.3213,
+        "implied_Ea_from_cP_kJ": -28.56,
+        "epsP": 0.0025,
+        "epsE": 0.0025
+      },
+      "M3_Norton14_PlusLU": {
+        "c0": 19.187,
+        "cP": 6.793,
+        "cT": -41420.3,
+        "cE": 8.662,
+        "c_sqrtLc": 37.593,
+        "c_sqrtLg": 10.437,
+        "c_sqrtLf": 33.229
+      }
+    },
+    "sr_formulas": {
+      "SR_Unseeded_TPE_Best": {
+        "terms": [
+          "P_sat_05",
+          "E_inv",
+          "T_warm_exp",
+          "T",
+          "P_x_T_cold"
+        ],
+        "formula": "117.315484*P/(P + 0.5) + 1.471401*T - 16.298127*exp(0.0666666666666667*T) + 13.865636 - 44.391532*exp(-0.05*T)*log(P + 1) + 33.969948/(0.2*E + 1)"
+      },
+      "SR_Unseeded_All4_Best": {
+        "terms": [
+          "P_sat_05",
+          "E_inv",
+          "T_sq",
+          "Lg",
+          "P_x_T_cold"
+        ],
+        "formula": "-9.462663*Lg + 131.706568*P/(P + 0.5) - 0.07073*T**2 + 5.386267 - 61.136679*exp(-0.05*T)*log(P + 1) + 33.629768/(0.2*E + 1)"
+      },
+      "SR_Seeded_All4_1SE": {
+        "terms": [
+          "Heimsath_ratio"
+        ],
+        "formula": "10.439225*log((P + 0.1)/(0.1*E + 0.1)) + 56.5042"
+      },
+      "SR_Seeded_All4_Best": {
+        "terms": [
+          "Norton_Heimsath",
+          "T_warm_exp",
+          "Heimsath_ratio",
+          "sqrt_Lg",
+          "Lg"
+        ],
+        "formula": "43.967793*sqrt(Lg) - 50.912348*Lg - 20.657874*exp(0.0666666666666667*T) - 71.435103*log((P + 0.1)/(0.1*E + 0.1)) + 82.525166*log((P*exp(0.04*T) + 0.1)/(0.1*E + 0.1)) + 68.742563"
+      }
+    },
+    "leaderboard": {
+      "M1a_Heimsath97_Diff90": {
+        "Conf": {
+          "n": 907,
+          "ptR2": 0.0045,
+          "RMSE": 44.95,
+          "Spearman": 0.0694,
+          "raw01": 0.0045,
+          "true01": 0.0059
+        },
+        "Test": {
+          "n": 637,
+          "ptR2": -0.0168,
+          "RMSE": 47.97,
+          "Spearman": 0.1085,
+          "raw01": -0.0202,
+          "true01": -0.0383
+        }
+      },
+      "M1b_Heimsath97_SinSlp90": {
+        "Conf": {
+          "n": 907,
+          "ptR2": 0.0172,
+          "RMSE": 44.67,
+          "Spearman": 0.1312,
+          "raw01": 0.0174,
+          "true01": 0.0225
+        },
+        "Test": {
+          "n": 637,
+          "ptR2": 0.0055,
+          "RMSE": 47.44,
+          "Spearman": 0.1852,
+          "raw01": 0.0046,
+          "true01": 0.0088
+        }
+      },
+      "M2a_Norton14_FixedEa59": {
+        "Conf": {
+          "n": 907,
+          "ptR2": 0.0182,
+          "RMSE": 44.64,
+          "Spearman": 0.1341,
+          "raw01": 0.0185,
+          "true01": 0.0239
+        },
+        "Test": {
+          "n": 637,
+          "ptR2": 0.0099,
+          "RMSE": 47.34,
+          "Spearman": 0.198,
+          "raw01": 0.0098,
+          "true01": 0.0186
+        }
+      },
+      "M2b_Norton14_FreeEa": {
+        "Conf": {
+          "n": 907,
+          "ptR2": 0.0428,
+          "RMSE": 44.08,
+          "Spearman": 0.2256,
+          "raw01": 0.0449,
+          "true01": 0.0581
+        },
+        "Test": {
+          "n": 637,
+          "ptR2": 0.0295,
+          "RMSE": 46.87,
+          "Spearman": 0.2469,
+          "raw01": 0.0322,
+          "true01": 0.0611
+        }
+      },
+      "M2b_Norton14_FreeEa_pt": {
+        "Conf": {
+          "n": 907,
+          "ptR2": 0.0367,
+          "RMSE": 44.22,
+          "Spearman": 0.2125,
+          "raw01": 0.0385,
+          "true01": 0.0499
+        },
+        "Test": {
+          "n": 637,
+          "ptR2": 0.0348,
+          "RMSE": 46.74,
+          "Spearman": 0.2571,
+          "raw01": 0.0404,
+          "true01": 0.0767
+        }
+      },
+      "M2c_Norton14_UnconstrTPE": {
+        "Conf": {
+          "n": 907,
+          "ptR2": 0.0561,
+          "RMSE": 43.77,
+          "Spearman": 0.2626,
+          "raw01": 0.0588,
+          "true01": 0.0761
+        },
+        "Test": {
+          "n": 637,
+          "ptR2": 0.0341,
+          "RMSE": 46.76,
+          "Spearman": 0.2583,
+          "raw01": 0.0366,
+          "true01": 0.0695
+        }
+      },
+      "SR_Unseeded_TPE_Best": {
+        "Conf": {
+          "n": 907,
+          "ptR2": 0.0631,
+          "RMSE": 43.61,
+          "Spearman": 0.2898,
+          "raw01": 0.0667,
+          "true01": 0.0864
+        },
+        "Test": {
+          "n": 637,
+          "ptR2": 0.0634,
+          "RMSE": 46.04,
+          "Spearman": 0.3036,
+          "raw01": 0.0729,
+          "true01": 0.1385
+        }
+      },
+      "GAM_TPE_Only": {
+        "Conf": {
+          "n": 907,
+          "ptR2": 0.0604,
+          "RMSE": 43.67,
+          "Spearman": 0.2694,
+          "raw01": 0.0633,
+          "true01": 0.082
+        },
+        "Test": {
+          "n": 637,
+          "ptR2": 0.0519,
+          "RMSE": 46.32,
+          "Spearman": 0.3227,
+          "raw01": 0.058,
+          "true01": 0.1102
+        }
+      },
+      "M3_Norton14_PlusLU": {
+        "Conf": {
+          "n": 907,
+          "ptR2": 0.0894,
+          "RMSE": 42.99,
+          "Spearman": 0.3202,
+          "raw01": 0.0944,
+          "true01": 0.1222
+        },
+        "Test": {
+          "n": 637,
+          "ptR2": 0.0812,
+          "RMSE": 45.6,
+          "Spearman": 0.324,
+          "raw01": 0.0903,
+          "true01": 0.1716
+        }
+      },
+      "SR_Unseeded_All4_Best": {
+        "Conf": {
+          "n": 907,
+          "ptR2": 0.0658,
+          "RMSE": 43.55,
+          "Spearman": 0.2925,
+          "raw01": 0.0696,
+          "true01": 0.0901
+        },
+        "Test": {
+          "n": 637,
+          "ptR2": 0.0649,
+          "RMSE": 46.01,
+          "Spearman": 0.301,
+          "raw01": 0.0746,
+          "true01": 0.1416
+        }
+      },
+      "SR_Seeded_All4_1SE": {
+        "Conf": {
+          "n": 907,
+          "ptR2": 0.0369,
+          "RMSE": 44.22,
+          "Spearman": 0.2081,
+          "raw01": 0.0388,
+          "true01": 0.0502
+        },
+        "Test": {
+          "n": 637,
+          "ptR2": 0.0432,
+          "RMSE": 46.54,
+          "Spearman": 0.2548,
+          "raw01": 0.0503,
+          "true01": 0.0955
+        }
+      },
+      "SR_Seeded_All4_Best": {
+        "Conf": {
+          "n": 907,
+          "ptR2": 0.0547,
+          "RMSE": 43.81,
+          "Spearman": 0.2804,
+          "raw01": 0.0577,
+          "true01": 0.0747
+        },
+        "Test": {
+          "n": 637,
+          "ptR2": 0.0729,
+          "RMSE": 45.81,
+          "Spearman": 0.3096,
+          "raw01": 0.0842,
+          "true01": 0.1598
+        }
+      },
+      "GAM_All4": {
+        "Conf": {
+          "n": 907,
+          "ptR2": 0.0797,
+          "RMSE": 43.22,
+          "Spearman": 0.3071,
+          "raw01": 0.0846,
+          "true01": 0.1095
+        },
+        "Test": {
+          "n": 637,
+          "ptR2": 0.0681,
+          "RMSE": 45.93,
+          "Spearman": 0.3091,
+          "raw01": 0.0784,
+          "true01": 0.1488
+        }
+      }
+    },
+    "paired_bootstrap_2500x": {
+      "SR_UnseededTPE_vs_NortonFreeEa": {
+        "pt": {
+          "delta": 0.0298,
+          "ci95": [
+            -0.0559,
+            0.1023
+          ],
+          "P_gt_0": 0.7712
+        },
+        "raw01": {
+          "delta": 0.0365,
+          "ci95": [
+            -0.0621,
+            0.1219
+          ],
+          "P_gt_0": 0.7844
+        },
+        "true01": {
+          "delta": 0.0744,
+          "ci95": [
+            -0.111,
+            0.2666
+          ],
+          "P_gt_0": 0.784
+        }
+      },
+      "SR_UnseededTPE_vs_NortonUnconstr": {
+        "pt": {
+          "delta": 0.027,
+          "ci95": [
+            -0.042,
+            0.0888
+          ],
+          "P_gt_0": 0.796
+        },
+        "raw01": {
+          "delta": 0.034,
+          "ci95": [
+            -0.0449,
+            0.1047
+          ],
+          "P_gt_0": 0.8188
+        },
+        "true01": {
+          "delta": 0.0696,
+          "ci95": [
+            -0.0854,
+            0.2298
+          ],
+          "P_gt_0": 0.8188
+        }
+      },
+      "NortonUnconstr_vs_NortonFreeEa": {
+        "pt": {
+          "delta": 0.0028,
+          "ci95": [
+            -0.0296,
+            0.0339
+          ],
+          "P_gt_0": 0.59
+        },
+        "raw01": {
+          "delta": 0.0024,
+          "ci95": [
+            -0.0348,
+            0.0394
+          ],
+          "P_gt_0": 0.572
+        },
+        "true01": {
+          "delta": 0.0048,
+          "ci95": [
+            -0.0697,
+            0.0775
+          ],
+          "P_gt_0": 0.572
+        }
+      },
+      "NortonFreeEa_vs_Heimsath97": {
+        "pt": {
+          "delta": 0.023,
+          "ci95": [
+            -0.016,
+            0.0536
+          ],
+          "P_gt_0": 0.894
+        },
+        "raw01": {
+          "delta": 0.0265,
+          "ci95": [
+            -0.0173,
+            0.0623
+          ],
+          "P_gt_0": 0.8952
+        },
+        "true01": {
+          "delta": 0.0542,
+          "ci95": [
+            -0.0328,
+            0.1401
+          ],
+          "P_gt_0": 0.8952
+        }
+      },
+      "SR_SeededAll4_vs_NortonFreeEa": {
+        "pt": {
+          "delta": 0.0389,
+          "ci95": [
+            -0.0498,
+            0.1161
+          ],
+          "P_gt_0": 0.8128
+        },
+        "raw01": {
+          "delta": 0.0473,
+          "ci95": [
+            -0.0561,
+            0.1403
+          ],
+          "P_gt_0": 0.8256
+        },
+        "true01": {
+          "delta": 0.0961,
+          "ci95": [
+            -0.1051,
+            0.3043
+          ],
+          "P_gt_0": 0.8252
+        }
+      },
+      "SR_SeededAll4_vs_NortonPlusLU": {
+        "pt": {
+          "delta": -0.007,
+          "ci95": [
+            -0.059,
+            0.0464
+          ],
+          "P_gt_0": 0.3888
+        },
+        "raw01": {
+          "delta": -0.0048,
+          "ci95": [
+            -0.0636,
+            0.0548
+          ],
+          "P_gt_0": 0.4324
+        },
+        "true01": {
+          "delta": -0.0081,
+          "ci95": [
+            -0.1305,
+            0.1195
+          ],
+          "P_gt_0": 0.432
+        }
+      },
+      "SR_UnseededAll4_vs_NortonPlusLU": {
+        "pt": {
+          "delta": -0.0151,
+          "ci95": [
+            -0.0628,
+            0.0329
+          ],
+          "P_gt_0": 0.2568
+        },
+        "raw01": {
+          "delta": -0.0144,
+          "ci95": [
+            -0.0684,
+            0.0386
+          ],
+          "P_gt_0": 0.2864
+        },
+        "true01": {
+          "delta": -0.0276,
+          "ci95": [
+            -0.137,
+            0.0852
+          ],
+          "P_gt_0": 0.286
+        }
+      },
+      "GAM_All4_vs_SR_SeededAll4": {
+        "pt": {
+          "delta": -0.0037,
+          "ci95": [
+            -0.0359,
+            0.0342
+          ],
+          "P_gt_0": 0.4
+        },
+        "raw01": {
+          "delta": -0.0045,
+          "ci95": [
+            -0.0427,
+            0.0394
+          ],
+          "P_gt_0": 0.3956
+        },
+        "true01": {
+          "delta": -0.0093,
+          "ci95": [
+            -0.0892,
+            0.0767
+          ],
+          "P_gt_0": 0.3952
+        }
+      }
+    },
+    "sr_structural_stability_50x": {
+      "mean_jaccard": 0.11,
+      "exact_set_match_of_50": 0,
+      "top_terms_unseeded": [
+        [
+          "sqrt_Lf",
+          0.82
+        ],
+        [
+          "P_sat_05",
+          0.44
+        ],
+        [
+          "Lc",
+          0.34
+        ],
+        [
+          "Lg_x_T_gauss",
+          0.34
+        ],
+        [
+          "T_x_E_log",
+          0.3
+        ],
+        [
+          "E_inv",
+          0.24
+        ],
+        [
+          "E_exp_decay",
+          0.24
+        ],
+        [
+          "Lc_x_T",
+          0.22
+        ]
+      ],
+      "top_terms_seeded": [
+        [
+          "sqrt_Lf",
+          0.8
+        ],
+        [
+          "Heimsath_ratio",
+          0.62
+        ],
+        [
+          "T_sq",
+          0.36
+        ],
+        [
+          "Lc",
+          0.22
+        ],
+        [
+          "Lg_x_T_gauss",
+          0.22
+        ],
+        [
+          "Lc_x_E_log",
+          0.22
+        ],
+        [
+          "Lc_x_T",
+          0.22
+        ],
+        [
+          "P_sat_05",
+          0.18
+        ]
+      ]
+    },
+    "loco_comparison": {},
+    "extreme_boundary_cm": {
+      "Cold_Arid_Steep": {
+        "Norton14_FreeEa": 28.2,
+        "Norton14_PlusLU": 31.7,
+        "SR_Unseeded_TPE": 13.3,
+        "SR_Seeded_All4": 23.5
+      },
+      "Temp_Humid_Flat": {
+        "Norton14_FreeEa": 76.2,
+        "Norton14_PlusLU": 104.6,
+        "SR_Unseeded_TPE": 87.5,
+        "SR_Seeded_All4": 90.4
+      },
+      "Trop_Wet_Flat": {
+        "Norton14_FreeEa": 94.0,
+        "Norton14_PlusLU": 92.8,
+        "SR_Unseeded_TPE": 66.7,
+        "SR_Seeded_All4": 70.1
+      },
+      "Hot_Extreme_Flat": {
+        "Norton14_FreeEa": 81.0,
+        "Norton14_PlusLU": 68.2,
+        "SR_Unseeded_TPE": 6.5,
+        "SR_Seeded_All4": -0.9
+      },
+      "Trop_Wet_Steep": {
+        "Norton14_FreeEa": 70.9,
+        "Norton14_PlusLU": 60.8,
+        "SR_Unseeded_TPE": 49.2,
+        "SR_Seeded_All4": 46.6
+      },
+      "Hot_Desert_Flat": {
+        "Norton14_FreeEa": 32.7,
+        "Norton14_PlusLU": 27.4,
+        "SR_Unseeded_TPE": -38.1,
+        "SR_Seeded_All4": -57.4
+      }
+    }
+  }
+}

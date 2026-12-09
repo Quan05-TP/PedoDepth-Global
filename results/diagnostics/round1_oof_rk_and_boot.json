@@ -1,0 +1,190 @@
+{
+  "rk_audit": {
+    "A": {
+      "weights_train_oof": {
+        "OOF5_TabM_DualScale": 0.4704,
+        "OOF5_CB_D6": 0.231,
+        "OOF5_CB_Huber": 0.2986,
+        "OOF5_XGB_NoCoords": 0.0
+      },
+      "oof_resid_variogram": {
+        "25-50km": {
+          "n_pairs": 26624,
+          "oof_resid_corr": -0.0012
+        },
+        "50-100km": {
+          "n_pairs": 245490,
+          "oof_resid_corr": 0.001
+        },
+        "100-250km": {
+          "n_pairs": 2692209,
+          "oof_resid_corr": -0.0033
+        },
+        "250-800km": {
+          "n_pairs": 9827132,
+          "oof_resid_corr": 0.0005
+        }
+      },
+      "rk_cfg": [
+        160.0,
+        1.5,
+        0.5,
+        0.1983872977596051
+      ]
+    },
+    "S": {
+      "weights_train_oof": {
+        "OOF5_TabM_DualScale": 0.2126,
+        "OOF5_CB_D6": 0.4061,
+        "OOF5_CB_Huber": 0.278,
+        "OOF5_XGB_NoCoords": 0.1033
+      },
+      "oof_resid_variogram": {
+        "25-50km": {
+          "n_pairs": 26624,
+          "oof_resid_corr": 0.0174
+        },
+        "50-100km": {
+          "n_pairs": 245490,
+          "oof_resid_corr": -0.0134
+        },
+        "100-250km": {
+          "n_pairs": 2692209,
+          "oof_resid_corr": -0.003
+        },
+        "250-800km": {
+          "n_pairs": 9827132,
+          "oof_resid_corr": -0.0017
+        }
+      },
+      "rk_cfg": [
+        50.0,
+        1.5,
+        0.5,
+        0.12335315394960972
+      ]
+    }
+  },
+  "fixed_bootstrap": {
+    "S_DualScale025_vs_PtMSE": {
+      "ptR2": {
+        "mean": 0.0004,
+        "ci_lo": -0.0016,
+        "ci_hi": 0.0027,
+        "P_gt_0": 0.6088
+      },
+      "01raw": {
+        "mean": 0.0009,
+        "ci_lo": -0.0014,
+        "ci_hi": 0.0036,
+        "P_gt_0": 0.7492
+      },
+      "01TRUE": {
+        "mean": 0.0012,
+        "ci_lo": -0.002,
+        "ci_hi": 0.005,
+        "P_gt_0": 0.7492
+      }
+    },
+    "S_DualScale050_vs_PtMSE": {
+      "ptR2": {
+        "mean": -0.001,
+        "ci_lo": -0.0039,
+        "ci_hi": 0.0026,
+        "P_gt_0": 0.2636
+      },
+      "01raw": {
+        "mean": -0.0006,
+        "ci_lo": -0.0042,
+        "ci_hi": 0.0038,
+        "P_gt_0": 0.3744
+      },
+      "01TRUE": {
+        "mean": -0.0008,
+        "ci_lo": -0.0061,
+        "ci_hi": 0.0054,
+        "P_gt_0": 0.3744
+      }
+    },
+    "S_CensoredAFT_vs_DualScale025": {
+      "ptR2": {
+        "mean": -0.0232,
+        "ci_lo": -0.0338,
+        "ci_hi": -0.0138,
+        "P_gt_0": 0.0
+      },
+      "01raw": {
+        "mean": -0.0255,
+        "ci_lo": -0.0369,
+        "ci_hi": -0.0145,
+        "P_gt_0": 0.0
+      },
+      "01TRUE": {
+        "mean": -0.0356,
+        "ci_lo": -0.0528,
+        "ci_hi": -0.0201,
+        "P_gt_0": 0.0
+      }
+    },
+    "S_OOFSimplex_vs_S10Best": {
+      "ptR2": {
+        "mean": -0.0116,
+        "ci_lo": -0.0172,
+        "ci_hi": -0.0065,
+        "P_gt_0": 0.0
+      },
+      "01raw": {
+        "mean": -0.014,
+        "ci_lo": -0.0212,
+        "ci_hi": -0.0073,
+        "P_gt_0": 0.0
+      },
+      "01TRUE": {
+        "mean": -0.0195,
+        "ci_lo": -0.0293,
+        "ci_hi": -0.01,
+        "P_gt_0": 0.0
+      }
+    },
+    "A_DualScale025_vs_PtMSE": {
+      "ptR2": {
+        "mean": 0.0026,
+        "ci_lo": -0.0021,
+        "ci_hi": 0.0091,
+        "P_gt_0": 0.7724
+      },
+      "01raw": {
+        "mean": 0.0043,
+        "ci_lo": -0.0022,
+        "ci_hi": 0.0129,
+        "P_gt_0": 0.8376
+      },
+      "01TRUE": {
+        "mean": 0.006,
+        "ci_lo": -0.0033,
+        "ci_hi": 0.0177,
+        "P_gt_0": 0.8376
+      }
+    },
+    "A_OOFSimplexRK_vs_S10Best": {
+      "ptR2": {
+        "mean": -0.0107,
+        "ci_lo": -0.0203,
+        "ci_hi": -0.0015,
+        "P_gt_0": 0.0108
+      },
+      "01raw": {
+        "mean": -0.0141,
+        "ci_lo": -0.027,
+        "ci_hi": -0.0017,
+        "P_gt_0": 0.0104
+      },
+      "01TRUE": {
+        "mean": -0.0202,
+        "ci_lo": -0.0375,
+        "ci_hi": -0.0026,
+        "P_gt_0": 0.0104
+      }
+    }
+  }
+}

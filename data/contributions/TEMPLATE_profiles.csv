@@ -1,0 +1,5 @@
+profile_id,latitude,longitude,A_cm,S_solum_cm,S_boundary_status,max_pit_depth_cm,has_ap,positional_uncertainty_m,sampling_year,land_use_observed,parent_material,country,source_dataset,notes
+EXAMPLE_LAB_0001,39.12450,-96.58120,28.0,115.0,confirmed_CR,150.0,1,10,2024,cropland,loess,United States,EXAMPLE_2026,Continuous Bt-to-C contact at 115 cm
+EXAMPLE_LAB_0002,34.26180,108.94210,22.0,140.0,right_censored,140.0,1,15,2025,cropland,loess,China,EXAMPLE_2026,Pit terminated inside Bw horizon at 140 cm (C/R not reached)
+EXAMPLE_LAB_0003,-1.28640,36.81720,18.0,180.0,right_censored,180.0,0,50,2023,grassland,volcanic_ash,Kenya,EXAMPLE_2026,Deep tropical profile; pit stopped in Bt at 180 cm
+EXAMPLE_LAB_0004,47.37690,8.54170,14.0,68.0,confirmed_CR,95.0,0,5,2024,forest,limestone_colluvium,Switzerland,EXAMPLE_2026,Sharp Bw-to-R limestone contact at 68 cm

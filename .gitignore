@@ -1,0 +1,33 @@
+# Python & Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Virtual Environments
+.venv/
+venv/
+env/
+conda-meta/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Secrets & Server Helpers (NEVER COMMIT!)
+.env
+*.pem
+*.key
+*_secrets*
+remote.py
+*credentials*
+
+# Scratch & Large Temporary Caches
+glo90_cache/
+tmp/
+*.log
+*.tmp

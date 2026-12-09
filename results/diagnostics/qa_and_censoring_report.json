@@ -1,0 +1,308 @@
+{
+  "n_total": 72921,
+  "split_counts": {
+    "train": 26675,
+    "train_extra_wosis": 26254,
+    "test": 9377,
+    "val": 5578,
+    "train_extra_kssl": 5037
+  },
+  "landcover_qa": {
+    "olm_esacci_lc_1992": {
+      "name": "ESACCI_1992",
+      "valid_pct": 100.0,
+      "nunique": 215,
+      "legal_code_pct": 25.01,
+      "n_illegal_codes": 179,
+      "sample_illegal_codes": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "self_compare_change_pct": 0.0,
+      "qa_passed": false
+    },
+    "olm_esacci_lc_2015": {
+      "name": "ESACCI_2015",
+      "valid_pct": 100.0,
+      "nunique": 32,
+      "legal_code_pct": 100.0,
+      "n_illegal_codes": 0,
+      "sample_illegal_codes": [],
+      "self_compare_change_pct": 0.0,
+      "qa_passed": true
+    },
+    "olm_hilda_1960": {
+      "name": "HILDA_1960",
+      "valid_pct": 99.99,
+      "nunique": 86,
+      "legal_code_pct": 38.56,
+      "n_illegal_codes": 79,
+      "sample_illegal_codes": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "self_compare_change_pct": 0.0,
+      "qa_passed": false
+    },
+    "olm_hilda_2015": {
+      "name": "HILDA_2015",
+      "valid_pct": 99.99,
+      "nunique": 81,
+      "legal_code_pct": 32.71,
+      "n_illegal_codes": 74,
+      "sample_illegal_codes": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "self_compare_change_pct": 0.0,
+      "qa_passed": false
+    },
+    "quarantined_columns": [
+      "hilda_changed_1960_2015",
+      "hilda_changed_1960_2015_clean",
+      "lc_changed_1992_2015",
+      "lc_changed_1992_2015_clean",
+      "olm_esacci_lc_1992",
+      "olm_hilda_1960",
+      "olm_hilda_2015"
+    ]
+  },
+  "censoring_by_split": {
+    "train": {
+      "n": 26675,
+      "S_status_r2_pct": {
+        "right_censored": 55.11,
+        "confirmed_continuous": 37.19,
+        "confirmed_interval": 4.0,
+        "confirmed_buried": 2.34,
+        "capped_250": 1.36
+      },
+      "A_status_r2_pct": {
+        "confirmed_A": 99.24,
+        "right_censored_A": 0.76
+      },
+      "boundary_master_pct": {
+        "C": 97.71,
+        "R": 2.01,
+        "W": 0.28
+      }
+    },
+    "val": {
+      "n": 5578,
+      "S_status_r2_pct": {
+        "right_censored": 47.96,
+        "confirmed_continuous": 43.96,
+        "confirmed_interval": 4.54,
+        "confirmed_buried": 2.47,
+        "capped_250": 1.08
+      },
+      "A_status_r2_pct": {
+        "confirmed_A": 99.3,
+        "right_censored_A": 0.7
+      },
+      "boundary_master_pct": {
+        "C": 98.4,
+        "R": 1.43,
+        "W": 0.17
+      }
+    },
+    "test": {
+      "n": 9377,
+      "S_status_r2_pct": {
+        "right_censored": 51.5,
+        "confirmed_continuous": 38.54,
+        "confirmed_interval": 6.29,
+        "confirmed_buried": 2.32,
+        "capped_250": 1.34
+      },
+      "A_status_r2_pct": {
+        "confirmed_A": 99.55,
+        "right_censored_A": 0.45
+      },
+      "boundary_master_pct": {
+        "C": 97.85,
+        "R": 1.86,
+        "W": 0.29
+      }
+    },
+    "train_extra_wosis": {
+      "n": 26254,
+      "S_status_r2_pct": {
+        "right_censored": 59.35,
+        "confirmed_continuous": 28.72,
+        "confirmed_interval": 9.23,
+        "confirmed_buried": 1.86,
+        "capped_250": 0.82,
+        "unknown": 0.02
+      },
+      "A_status_r2_pct": {
+        "confirmed_A": 68.96,
+        "unknown_A": 16.77,
+        "right_censored_A": 14.27
+      },
+      "boundary_master_pct": {
+        "C": 96.73,
+        "R": 2.9,
+        "W": 0.33,
+        "M": 0.04
+      }
+    },
+    "train_extra_kssl": {
+      "n": 5037,
+      "S_status_r2_pct": {
+        "unknown": 100.0
+      },
+      "A_status_r2_pct": {
+        "unknown_A": 100.0
+      },
+      "boundary_master_pct": {}
+    }
+  },
+  "censoring_test_continent": {
+    "Africa": {
+      "n": 2206,
+      "med_S_frozen": 100.0,
+      "med_pit_cm": 118.0,
+      "S_status_r2_pct": {
+        "right_censored": 74.52,
+        "confirmed_continuous": 22.48,
+        "confirmed_interval": 1.86,
+        "capped_250": 0.59,
+        "confirmed_buried": 0.54
+      }
+    },
+    "Asia": {
+      "n": 441,
+      "med_S_frozen": 69.0,
+      "med_pit_cm": 120.0,
+      "S_status_r2_pct": {
+        "confirmed_continuous": 61.45,
+        "right_censored": 30.84,
+        "confirmed_interval": 3.63,
+        "confirmed_buried": 3.17,
+        "capped_250": 0.91
+      }
+    },
+    "Europe": {
+      "n": 269,
+      "med_S_frozen": 80.0,
+      "med_pit_cm": 120.0,
+      "S_status_r2_pct": {
+        "confirmed_continuous": 53.53,
+        "right_censored": 36.8,
+        "confirmed_interval": 5.58,
+        "confirmed_buried": 2.97,
+        "capped_250": 1.12
+      }
+    },
+    "Northern America": {
+      "n": 6112,
+      "med_S_frozen": 104.0,
+      "med_pit_cm": 152.0,
+      "S_status_r2_pct": {
+        "right_censored": 45.71,
+        "confirmed_continuous": 41.39,
+        "confirmed_interval": 8.25,
+        "confirmed_buried": 2.93,
+        "capped_250": 1.72
+      }
+    },
+    "Oceania": {
+      "n": 18,
+      "med_S_frozen": 102.0,
+      "med_pit_cm": 145.0,
+      "S_status_r2_pct": {
+        "confirmed_continuous": 50.0,
+        "right_censored": 44.44,
+        "capped_250": 5.56
+      }
+    },
+    "South America": {
+      "n": 331,
+      "med_S_frozen": 70.0,
+      "med_pit_cm": 107.0,
+      "S_status_r2_pct": {
+        "confirmed_continuous": 49.55,
+        "right_censored": 44.71,
+        "confirmed_interval": 4.23,
+        "confirmed_buried": 1.51
+      }
+    }
+  },
+  "ground_truth_test_S_lt_A_pct": 0.0,
+  "climate_unit_audit": {
+    "cru_tmp_med": 14.3,
+    "cru_pre_med": 954.43,
+    "chelsa_bio01_med": 14.96,
+    "chelsa_bio12_med": 996.36,
+    "note": "cru_pre is monthly mean mm/mo if ~60-80 vs chelsa_bio12 annual mm/yr (~750)!"
+  },
+  "s11r2_cv5_25km_verified": {
+    "fold_0": {
+      "n": 7268,
+      "min_km": 25.0975,
+      "pct_lt_25km": 0.0
+    },
+    "fold_1": {
+      "n": 4852,
+      "min_km": 25.0602,
+      "pct_lt_25km": 0.0
+    },
+    "fold_2": {
+      "n": 4852,
+      "min_km": 25.0602,
+      "pct_lt_25km": 0.0
+    },
+    "fold_3": {
+      "n": 4852,
+      "min_km": 25.0985,
+      "pct_lt_25km": 0.0
+    },
+    "fold_4": {
+      "n": 4851,
+      "min_km": 25.1085,
+      "pct_lt_25km": 0.0
+    }
+  },
+  "test_orig_components": 485,
+  "test_merged_singlecell_blocks": 481
+}
